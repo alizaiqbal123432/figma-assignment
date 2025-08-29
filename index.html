@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: inter;
+            background-color: black;
+            color: white;
+            margin-left: 0;
+            padding: 0px;
+        }
+
+        .flex {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            line-height: 0px;
+        }
+
+        .flex img {
+            width: auto;
+            height: 100px;
+        }
+
+
+
+
+        .s {
+            display: flex;
+            gap: 3px;
+            font-weight: 500;
+            flex-wrap: wrap;
+            word-spacing: 1px;
+        }
+
+        .s,
+        .flex a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .sa button {
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            background: #335DD2;
+            color: white;
+            font-weight: 800;
+        }
+
+
+
+        #a h1 {
+            color: whitesmoke;
+            font-weight: 700;
+            font-size: max(2vw, 50px);
+        }
+
+        #qqq {
+            flex-wrap: wrap;
+            display: flex;
+            gap: 3vw;
+            padding: 2rem 3rem;
+        }
+
+        #b {
+            font-size: max(1vw, 20px);
+            color: aliceblue;
+            font-weight: 400;
+            line-height: 32px;
+        }
+
+        /**  css me jab min-width bari hoo max-width se to hammesha  css min-width ko  ahmyate deta ha jese:**/
+        #aa {
+            min-width: 20vw;
+            max-width: 28vw;
+            background: #333;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+
+        #id {
+            font-size: min(2.7vw, 28px);
+            padding: 14px;
+            display: inline-block;
+            color: #828493;
+            border-radius: 8px;
+            background: #051c5a;
+        }
+
+        #aa #v {
+            background-color: #222222;
+            height: 34px;
+            max-width: 500px;
+            width: 23.9vw;
+            color: white;
+            border-radius: 34px;
+        }
+
+
+        input::placeholder {
+            color: white;
+            font-size: min(1.5vw, 29px);
+            padding: 23px;
+
+        }
+
+        #aa h1 {
+            color: blue;
+            margin-bottom: 1.5rem;
+            font-size: min(3vw, 40px);
+
+        }
+
+
+
+
+
+        #c button {
+            font-size: 20px;
+            color: white;
+            font-weight: 70;
+            border-radius: 8px;
+            background: black;
+            border: 1px groove lightgray;
+        }
+
+        #aa #xx {
+            text-align: center;
+            font-size: min(1.3vw, 28px);
+            font-weight: 260;
+        }
+
+        #aa #al {
+            text-align: center;
+            font-size: min(1.3vw, 28px);
+            font-weight: 260;
+        }
+
+        span {
+            color: blue;
+        }
+
+
+
+
+        #p {
+            font-size: min(2.19vw, 1.4vw);
+            padding: 1rem 23rem;
+            color: blue;
+        }
+
+        #ii {
+            gap: 2rem;
+            flex-wrap: wrap;
+            display: flex;
+            margin-top: 29px;
+        }
+
+        #jj {
+            border: 1px solid red;
+            min-width: 10px;
+            width: 400px;
+            line-height: 25px;
+        }
+
+        #ii h1 {
+            line-height: 34px;
+            font-weight: 800;
+            font-size: 40px;
+
+        }
+
+        #ii p {
+            color: #828493;
+        }
+
+        #ii #about {
+            color: #335DD2;
+            font-size: 20px;
+            line-height: 2px;
+        }
+
+        #ali {
+            position: relative;
+            border: 1px solid white;
+            min-width: 10px;
+            width: 320px;
+            min-height: 340px;
+        }
+
+        #alii {
+            background: #212121;
+            box-shadow: 0px 0px 30px gray;
+            border: 1px solid gray;
+            max-width: 100px;
+            width: 40px;
+            min-height: 40px;
+            border-radius: 700px 700px 700px 700px;
+            position: absolute;
+            top: 70px;
+            left: 20px;
+        }
+
+        #aliii {
+            background: #212121;
+            border: 1px solid gray;
+            box-shadow: 0px 0px 30px gray;
+            width: 40px;
+            height: 40px;
+            border-radius: 700px 700px 700px 700px;
+            position: absolute;
+            top: 200px;
+            left: 20px;
+        }
+
+
+        #aliiii {
+            background: #212121;
+            border: 1px solid gray;
+            box-shadow: 0px 0px 30px gray;
+            width: 220px;
+            height: 50px;
+            border-radius: 12px 12px 12px 12px;
+            position: absolute;
+            top: 64px;
+            left: 80px;
+        }
+
+        #aliiiii {
+            background: #212121;
+            border: 1px solid gray;
+            box-shadow: 0px 0px 30px gray;
+            width: 220px;
+            height: 80px;
+            border-radius: 12px 12px 12px 12px;
+            position: absolute;
+            top: 200px;
+            left: 80px;
+        }
+
+        #aliza {
+            background: #303030;
+            border: 1px solid gray;
+            box-shadow: 0px 0px 30px gray;
+            width: 80px;
+            height: 13px;
+            border-radius: 12px 12px 12px 12px;
+            position: absolute;
+            top: 82px;
+            left: 110px;
+        }
+
+        #alizaa {
+            background: #303030;
+            border: 1px solid gray;
+            box-shadow: 0px 0px 30px gray;
+            width: 140px;
+            height: 13px;
+            border-radius: 12px 12px 12px 12px;
+            position: absolute;
+            top: 220px;
+            left: 110px;
+        }
+
+
+        #AA {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px 12px 12px 12px;
+            position: absolute;
+            top: 240px;
+            left: 90px;
+        }
+
+        #div p {
+            text-align: center;
+            letter-spacing: 3px;
+            color: #335DD2;
+            font-size: min(3vw, 34px);
+            font-weight: 800;
+        }
+
+        #div h1 {
+            line-height: 64px;
+            font-size: 56px;
+            text-transform: capitalize;
+        }
+
+
+
+        #main {
+            display: inline-flex;
+            grid-template-columns: 23px 23px;
+        }
+
+        #magep {
+            position: relative;
+            top: 0px;
+            font-weight: 700;
+            font-size: 30px;
+        }
+
+        #mainn {
+            display: inline-flex;
+            grid-template-columns: 23px 23px;
+        }
+
+        #qq {
+            position: relative;
+            left: 1px;
+            top: 7px;
+            font-weight: 700;
+            font-size: 30px;
+        }
+
+
+
+        #iq img {
+            max-width: 800vw;
+            height: 300px;
+            width: 97vw;
+            min-width: 60vw;
+        }
+
+        #ff {
+            font-size: 19px;
+            padding: 23px;
+            border: 8px solid #212121;
+            background-color: #0E151B;
+            max-width: 1120px;
+            min-width: 400px;
+            width: 40vw;
+            
+        }
+
+
+        .wwff1 {
+            display: flex;
+            flex-direction: row;
+            border-bottom: 1px solid #212121;
+            max-width: 1000px;
+            min-width: 400px;
+            width: 40vw;
+            line-height: 30px;
+            justify-content: space-between;
+            gap: 2vw;
+        }
+
+
+        .spann {
+            color: red;
+        }
+
+
+        #last {
+            height: 70px;
+            width: 110px;
+        }
+
+        #ma {
+            padding-top: 18px;
+            display: flex;
+        }
+
+
+        #ma p {
+            position: relative;
+            bottom: 20px;
+        }
+
+        #idd {
+            height: auto;
+            min-width: 50px;
+            width: 3vw;
+            max-width: 4vw;
+            border-radius: 12px;
+        }
+
+
+        #span {
+            color: #303030;
+        }
+
+        #token {
+            font-weight: 900;
+            font-size: max(3vw, 30px);
+        }
+
+        #laa {
+            margin-top: 34px;
+            margin-left: 7vw;
+            border: none;
+            width: 36vw;
+            max-width: 90vw;
+            min-width: 260px;
+            text-align: center;
+        }
+
+        #dd {
+            font-size: max(1.2vw, 20px);
+            border: 1px solid #335DD2;
+            display: inline;
+            background-color: #335DD2;
+            padding: 12px;
+        }
+
+        #ww {
+            font-size: max(2vw, 20px);
+            margin-bottom: 38px;
+
+        }
+
+
+        #flexx {
+            margin-top: 67px;
+            display: flex;
+            flex-direction: row;
+            gap: 19vw;
+        }
+
+        #qqi {
+            width: 190px;
+            height: auto;
+        }
+
+        #ok {
+            display: flex;
+            flex-direction: row;
+            gap: 3vw;
+            margin-top: 70px;
+            font-size: 20px;
+        }
+
+
+        #box {
+            border: none;
+            width: 450px;
+        }
+
+        #box #a {
+            font-size: max(1.3vw, 16px);
+            position: relative;
+            bottom: 30px;
+
+        }
+
+        #box #ab {
+            font-size: max(1.3vw, 16px);
+
+        }
+
+        @media screen and (max-width:786px) {
+
+
+            #iq #img1,
+            #img2,
+            #img3,
+            #img4,
+            #img5 {
+                height: 80px;
+                object-fit: contain;
+            }
+
+            #main {
+                display: inline-grid;
+                grid-template-columns: 23px 23px;
+            }
+
+            #magep {
+                position: relative;
+                left: 40px;
+                top: 9px;
+                font-weight: 500;
+                font-size: 20px;
+            }
+
+            #qq {
+                position: relative;
+                font-weight: 300;
+                font-size: 28px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="flex">
+              <p><a href="" id="c"><img
+                        src="assets/logo.png"></a></p>
+
+             <div class="s">
+
+                  <p><a href="/">Web XV</a></p>
+                  <p><a href="/">All project</a></p>
+                 <p><a href="/">Community</a></p>
+                 <p><a href="/">About us</a></p>
+                  </div>
+              <div class="sa">
+                <p><button>Register</button></p>
+            </div>
+        </div>
+    </header>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <div id="qqq">
+        <div id="a">
+            <h1>Welcome to Web XV</h1>
+            <p id="b"> Meet cool WEB3 projects and connect with
+                other crypto enthusiasts!</p>
+
+            <p id="id">REGISTER NOW</p>
+        </div>
+        <div id="aa">
+            <h1>Welcome back</h1>
+            <input type="input" name="username" placeholder="Username or email" id="v">
+            <br><br />
+            <input type="password" name="password" placeholder="Password" id="v">
+            <p id="c"><button>LOGIN</button></p>
+            <p id="xx">Forgotten your password?</p>
+            <p id="al">Don&apos;t have an account? <span>Register</span></p>
+        </div>
+    </div>
+
+
+    <div id="iq">
+        <img src="./Logos (1).png">
+    </div>
+
+
+
+    <div id="div">
+
+        <p>cryptocurrencies</p>
+        <h1>Top crypto chart</h1>
+    </div>
+
+
+
+
+
+    </div>
+
+
+    <div id="ff" >
+        <div class="wwff1">
+            <p>Name</p>
+            <p>Price</p>
+            <p>Graph</p>
+        </div>
+
+        <div class="wwff1">
+            <div id="ma">
+                <div>
+                    <img id="idd"
+                        src="assets/btc.png">
+                </div>
+                <div>
+                    <p>Bitcoin<br><span id="span">BTC/USD</span></p>
+                </div>
+            </div>
+            <p>$42,122,00<span class="spann">-2.03%</span></p>
+            <p><img src="assets/chart.png"
+                    id="last"></p>
+        </div>
+        <div class="wwff1">
+            <div id="ma">
+                <div><img id="idd"
+                        src="assets/eth.jpg">
+                </div>
+                <div>
+                    <p>Ethereum <br><span id="span">ETH/USD</span></p>
+                </div>
+            </div>
+            <p>$2,214.77<span class="spann">-2.22%</span></p>
+            <p><img src="assets/chart.png"
+                    id="last"></p>
+        </div>
+        <div class="wwff1">
+            <div id="ma">
+                <div><img id="idd"
+                        src="assets/usdt.png"
+                        alt="sorry"></div>
+                <div>
+                    <p>Tether<br><span id="span">USDT/USD</span></p>
+                </div>
+            </div>
+            <p>$0.9999<span class="spann">0.04%</span></p>
+            <p><img src="assets/chart.png"
+                    id="last"></p>
+        </div>
+        <div class="wwff1">
+            <div id="ma">
+                <div><img id="idd"
+                        src="assets/solana.jpg">
+                </div>
+                <div>
+                    <p>Solana <br><span id="span">SOL/USD</span></p>
+                </div>
+            </div>
+            <p>$107.41<span class="spann">-11.20%</span></p>
+            <p><img src="assets/chart.png"
+                    id="last"></p>
+        </div>
+        <div class="wwff1">
+            <div id="ma">
+                <div><img id="idd"
+                        src="assets/xrp.png">
+                </div>
+                <div>
+                    <p>XRP <br><span id="span">XRP/USD</span></p>
+                </div>
+            </div>
+            <p>$0.6183<span class="spann">-3.09%</span></p>
+            <p><img src="assets/chart.png"
+                    id="last"></p>
+        </div>
+
+    </div>
+    <div id="laa">
+        <h1 id="token">With XV Token the possibilities are limitless</h1>
+        <br>
+        <p id="ww">One token for everything. $XV is the utility token for an ecosystem that has gotten bigger than ever
+            before and is now fully community-oriented.</p>
+        <p id="dd">Register Now</p>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <div id="flexx">
+        <div id="box">
+            <img id="qqi" src="assets/logo.png">
+            <p id="a">A SocialFi platform for Web3.0 projects to connect with users.</p>
+            <p id="ab">WebXV is a decentralized social platform for Web3.0 users to meet and connect with one another
+            </p>
+        </div>
+        <div id="ok">
+            <div>
+
+                <p>Company</p>
+                <p>About us</p>
+                <p>Projects</p>
+                <p>Community</p>
+                <p>Privacy Policy</p>
+                <p>Terms and conditions</p>
+            </div>
+            <div>
+                <p>Social</p>
+                <p>Tik Tok</p>
+                <p>Twitter</p>
+                <p>Youtube</p>
+                <p>Telegram</p>
+            </div>
+</body>
